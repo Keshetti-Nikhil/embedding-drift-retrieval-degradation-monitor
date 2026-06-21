@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: embedding-drift-retrieval-degradation-monitor
+message: "An embedding-drift monitor showing marginal distribution monitors miss query-corpus misalignment while a query-corpus alignment metric tracks retrieval recall."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-08-06"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/embedding-drift-retrieval-degradation-monitor"

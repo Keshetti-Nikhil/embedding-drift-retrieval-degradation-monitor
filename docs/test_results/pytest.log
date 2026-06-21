@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/embedding-drift-retrieval-degradation-monitor/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/embedding-drift-retrieval-degradation-monitor
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 12 items
+
+tests/test_generate.py::test_shapes_and_unit_norm PASSED                 [  8%]
+tests/test_generate.py::test_determinism PASSED                          [ 16%]
+tests/test_generate.py::test_relevant_ids_are_in_range PASSED            [ 25%]
+tests/test_generate.py::test_planted_docs_are_near_their_query PASSED    [ 33%]
+tests/test_generate.py::test_random_rotation_is_orthonormal PASSED       [ 41%]
+tests/test_monitor.py::test_baseline_retrieves_planted_docs PASSED       [ 50%]
+tests/test_monitor.py::test_consistent_rotation_preserves_recall_but_moves_centroid PASSED [ 58%]
+tests/test_monitor.py::test_query_only_rotation_collapses_recall_but_not_centroid PASSED [ 66%]
+tests/test_monitor.py::test_centroid_drift_is_anticorrelated_with_recall PASSED [ 75%]
+tests/test_monitor.py::test_alignment_tracks_recall PASSED               [ 83%]
+tests/test_runner.py::test_run_writes_summary_and_figures PASSED         [ 91%]
+tests/test_runner.py::test_monitor_misses_what_matters PASSED            [100%]
+
+============================== 12 passed in 3.60s ==============================
